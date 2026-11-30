@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="docs/screenshots/scanner.png" alt="FitMate TCM Label Scanner" width="49%" />
+  <img src="docs/screenshots/audit-result.png" alt="FitMate TCM Ingredient Safety Result" width="49%" />
+</p>
+
 # FitMate
 
 FitMate is an intelligent Traditional Chinese Medicine (TCM) safety scanner and automated advisory assistant built as a Progressive Web App (PWA) with a WhatsApp chatbot companion. The system enables consumers to inspect TCM and herbal product packaging using their device camera or file upload, extracts Mandarin Hanzi and Latin ingredient text, cross-references findings against a curated 1,500-ingredient TCM and herbal database (320 toxic/restricted, 1,180 safe) derived from official BPOM OTSKK & PerBPOM No. 25/2023 Lampiran VIII, Kemenkes RI Farmakope Herbal Indonesia (FHI Edisi II & Suplemen 1–2), SymMap v2.0, HKCMMS Vol. 1–11, TCM-MKG (ChP 2020 + NCBI Taxonomy), and EFSA Compendium of Botanicals, and flags hazardous adulterants or contraindications with zero AI hallucination.
